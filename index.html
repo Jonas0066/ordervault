@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OrderVault — Export Amazon Order History to Tax CSV &amp; QuickBooks (100% Local)</title>
+    <meta
+      name="description"
+      content="Export Amazon order history to Schedule C CSV, QuickBooks bank feed, multi-tab Excel, and local invoice ZIP binders. Split sales tax & shipping 100% locally with zero password required."
+    />
+    <style>
+      :root {
+        --bg: #0c0d11;
+        --surface: #15171f;
+        --border: #2a3040;
+        --text: #f3f4f6;
+        --muted: #9ca3af;
+        --accent: #f97316;
+        --accent-bright: #fb923c;
+        --green: #10b981;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; line-height: 1.6; }
+      a { color: var(--accent-bright); text-decoration: none; }
+      a:hover { text-decoration: underline; }
+      .wrap { max-width: 960px; margin: 0 auto; padding: 28px 24px 72px; }
+      nav { display: flex; justify-content: space-between; align-items: center; padding-bottom: 24px; border-bottom: 1px solid var(--border); }
+      .brand { font-size: 19px; font-weight: 750; color: var(--text); }
+      .brand span { color: var(--accent-bright); }
+      .nav-links { display: flex; gap: 20px; font-size: 14px; }
+      .nav-links a { color: var(--muted); }
+      .hero { padding: 64px 0 48px; text-align: center; }
+      .pill { display: inline-block; padding: 5px 14px; border-radius: 99px; font-size: 12px; font-weight: 700; letter-spacing: 0.05em; color: #fdba74; background: rgba(249, 115, 22, 0.16); border: 1px solid rgba(251, 146, 60, 0.45); }
+      h1 { font-size: clamp(32px, 5vw, 52px); line-height: 1.12; letter-spacing: -0.03em; margin: 18px auto 16px; max-width: 780px; }
+      .lead { font-size: 18px; color: var(--muted); max-width: 660px; margin: 0 auto 30px; }
+      .cta-row { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+      .btn { display: inline-block; padding: 12px 24px; border-radius: 10px; font-weight: 700; font-size: 15px; }
+      .btn-primary { background: var(--accent); color: #160a02; }
+      .btn-secondary { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+      .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin: 40px 0; }
+      .card { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 22px; }
+      .card h3 { margin: 0 0 8px; font-size: 17px; }
+      .card p { margin: 0; font-size: 14px; color: var(--muted); }
+      .pricing { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; margin: 48px 0; }
+      .price-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+      .price-card.pro { border-color: rgba(251, 146, 60, 0.65); background: linear-gradient(160deg, rgba(249, 115, 22, 0.12), var(--surface)); }
+      .price-tag { font-size: 36px; font-weight: 800; margin: 8px 0 4px; }
+      .price-sub { font-size: 13px; color: var(--muted); margin-bottom: 18px; }
+      ul.feat { list-style: none; padding: 0; margin: 0; display: grid; gap: 9px; font-size: 14px; }
+      ul.feat li::before { content: "✓ "; color: var(--green); font-weight: 700; }
+      footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--border); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; font-size: 13px; color: var(--muted); }
+      .foot-links { display: flex; gap: 18px; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <nav>
+        <div class="brand">Order<span>Vault</span></div>
+        <div class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="terms.html">Terms</a>
+          <a href="refund.html">Refunds</a>
+        </div>
+      </nav>
+
+      <section class="hero">
+        <span class="pill">100% LOCAL-FIRST · ZERO PASSWORD · ZERO CLOUD UPLOAD</span>
+        <h1>Export Amazon Order History Into Tax-Ready CSV &amp; QuickBooks</h1>
+        <p class="lead">
+          Split sales tax, shipping, and subtotals across an entire tax year directly inside your browser. Tag business expenses and download a complete local Tax Binder ZIP without recurring subscriptions.
+        </p>
+        <div class="cta-row">
+          <a href="#pricing" class="btn btn-primary">Get OrderVault Pro ($19 One-Time)</a>
+          <a href="#features" class="btn btn-secondary">Explore Features</a>
+        </div>
+      </section>
+
+      <section id="features" class="grid-3">
+        <div class="card">
+          <h3>Full-Year Local Harvesting</h3>
+          <p>Reads orders across Amazon US, UK, CA, and DE using your active browser session. Never asks for your Amazon password or syncs data externally.</p>
+        </div>
+        <div class="card">
+          <h3>Schedule C &amp; QuickBooks Ready</h3>
+          <p>Automatically separates Subtotal, Shipping, and Sales Tax, tags business vs. personal items, and outputs QuickBooks bank feed CSV or multi-tab Excel.</p>
+        </div>
+        <div class="card">
+          <h3>Offline Privacy Central Cleaner</h3>
+          <p>Already requested Amazon's raw Retail.OrderHistory.csv dump? Drop it into OrderVault offline to clean columns and generate monthly tax totals instantly.</p>
+        </div>
+      </section>
+
+      <section id="pricing" class="pricing">
+        <div class="price-card">
+          <h3>Free Forever</h3>
+          <div class="price-tag">$0</div>
+          <div class="price-sub">No account required</div>
+          <ul class="feat">
+            <li>Unlimited current-page Amazon order CSV export</li>
+            <li>Clean UTF-8 dates, Order IDs, items &amp; totals</li>
+            <li>Direct links to printable Amazon invoices</li>
+            <li>Offline Privacy Central CSV preview (up to 25 rows)</li>
+          </ul>
+        </div>
+        <div class="price-card pro">
+          <h3>OrderVault Pro</h3>
+          <div class="price-tag">$19</div>
+          <div class="price-sub">One-time payment · Lifetime license (up to 3 devices) · 14-day refund guarantee</div>
+          <ul class="feat">
+            <li>Full-year multi-page order harvesting</li>
+            <li>Automatic Subtotal, Sales Tax &amp; Shipping breakdown</li>
+            <li>Schedule C CSV, QuickBooks CSV &amp; Multi-Tab Excel (.xls)</li>
+            <li>Business vs. Personal expense tagging &amp; keyword rules</li>
+            <li>Full Tax Binder ZIP with printable HTML invoice archive</li>
+            <li>Unlimited offline Privacy Central CSV cleaning</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer>
+        <div>© 2026 OrderVault · Independent software product. Not affiliated with Amazon. Support: <a href="mailto:jonaswang0066@gmail.com">jonaswang0066@gmail.com</a></div>
+        <div class="foot-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="refund.html">Refund Policy</a>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
